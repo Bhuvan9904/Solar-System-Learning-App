@@ -1,0 +1,732 @@
+{
+  "quiz_questions": [
+    {
+      "id": "q_001",
+      "type": "identify_planet",
+      "difficulty": "easy",
+      "prompt": "Which planet has the Great Red Spot?",
+      "correct": "Jupiter",
+      "distractors": [
+        "Saturn",
+        "Neptune",
+        "Mars"
+      ],
+      "explanation": "Jupiter's Great Red Spot is a giant storm that has been raging for over 400 years.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Venus rotates backwards compared to most planets.",
+      "answer": true,
+      "explanation": "Venus has retrograde rotation, meaning it spins in the opposite direction to most planets.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_003",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which planet is closest to the Sun?",
+      "correct": "Mercury",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "explanation": "Mercury is the innermost planet in our Solar System.",
+      "category": "planetary_order"
+    },
+    {
+      "id": "q_004",
+      "type": "identify_planet",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most moons?",
+      "correct": "Saturn",
+      "distractors": [
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ],
+      "explanation": "Saturn has 146 confirmed moons, more than any other planet.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_005",
+      "type": "numeric_compare",
+      "difficulty": "medium",
+      "prompt": "Which planet is larger in diameter: Earth or Mars?",
+      "correct": "Earth",
+      "comparison": {
+        "Earth": 12742,
+        "Mars": 6779
+      },
+      "explanation": "Earth's diameter is 12,742 km while Mars is only 6,779 km.",
+      "category": "planetary_size"
+    },
+    {
+      "id": "q_006",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Which planet is known as the Red Planet?",
+      "correct": "Mars",
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "explanation": "Mars appears red due to iron oxide (rust) on its surface.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_007",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Uranus rotates on its side with a tilt of 98 degrees.",
+      "answer": true,
+      "explanation": "Uranus has an extreme axial tilt, making it appear to roll around the Sun.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_008",
+      "type": "identify_planet",
+      "difficulty": "easy",
+      "prompt": "Which planet has the fastest winds in the Solar System?",
+      "correct": "Neptune",
+      "distractors": [
+        "Jupiter",
+        "Saturn",
+        "Uranus"
+      ],
+      "explanation": "Neptune's winds can reach speeds of up to 2,100 km/h.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_009",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet has the longest day (rotation period)?",
+      "correct": "Venus",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "explanation": "Venus takes 243 Earth days to complete one rotation.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_010",
+      "type": "identify_planet",
+      "difficulty": "medium",
+      "prompt": "Which planet has the largest volcano in the Solar System?",
+      "correct": "Mars",
+      "distractors": [
+        "Earth",
+        "Venus",
+        "Mercury"
+      ],
+      "explanation": "Olympus Mons on Mars is three times taller than Mount Everest.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_011",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Earth is the only planet known to support life.",
+      "answer": true,
+      "explanation": "So far, Earth is the only planet where we have confirmed the existence of life.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_012",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most extreme temperature variations?",
+      "correct": "Mercury",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "explanation": "Mercury's temperature ranges from -180°C to 430°C.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_013",
+      "type": "identify_planet",
+      "difficulty": "easy",
+      "prompt": "Which planet is the hottest in our Solar System?",
+      "correct": "Venus",
+      "distractors": [
+        "Mercury",
+        "Earth",
+        "Mars"
+      ],
+      "explanation": "Venus has a runaway greenhouse effect, making it hotter than Mercury.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_014",
+      "type": "numeric_compare",
+      "difficulty": "hard",
+      "prompt": "Which planet has a longer year: Jupiter or Saturn?",
+      "correct": "Saturn",
+      "comparison": {
+        "Jupiter": 4333,
+        "Saturn": 10759
+      },
+      "explanation": "Saturn takes 29.5 Earth years to orbit the Sun, while Jupiter takes 11.9 years.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_015",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet was discovered first with a telescope?",
+      "correct": "Uranus",
+      "options": [
+        "Neptune",
+        "Uranus",
+        "Pluto",
+        "Ceres"
+      ],
+      "explanation": "William Herschel discovered Uranus in 1781 using a telescope.",
+      "category": "planetary_discovery"
+    },
+    {
+      "id": "q_016",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Saturn's rings are made of ice and rock particles.",
+      "answer": true,
+      "explanation": "Saturn's rings consist of countless particles of ice and rock of various sizes.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_017",
+      "type": "identify_planet",
+      "difficulty": "easy",
+      "prompt": "Which planet is the largest in our Solar System?",
+      "correct": "Jupiter",
+      "distractors": [
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ],
+      "explanation": "Jupiter is more massive than all other planets combined.",
+      "category": "planetary_size"
+    },
+    {
+      "id": "q_018",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most moons among the gas giants?",
+      "correct": "Saturn",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ],
+      "explanation": "Saturn has 146 moons, while Jupiter has 95.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_019",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Mars has two moons: Phobos and Deimos.",
+      "answer": true,
+      "explanation": "Mars has two small, irregularly shaped moons that are likely captured asteroids.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_020",
+      "type": "identify_planet",
+      "difficulty": "medium",
+      "prompt": "Which planet has the densest atmosphere?",
+      "correct": "Venus",
+      "distractors": [
+        "Earth",
+        "Mars",
+        "Mercury"
+      ],
+      "explanation": "Venus has a thick atmosphere that creates extreme surface pressure.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_021",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which planet was discovered through mathematical prediction?",
+      "correct": "Neptune",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Pluto",
+        "Ceres"
+      ],
+      "explanation": "Neptune's existence was predicted mathematically before it was observed.",
+      "category": "planetary_discovery"
+    },
+    {
+      "id": "q_022",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Mercury has no atmosphere.",
+      "answer": true,
+      "explanation": "Mercury has virtually no atmosphere due to its small size and proximity to the Sun.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_023",
+      "type": "identify_planet",
+      "difficulty": "easy",
+      "prompt": "Which planet is our home planet?",
+      "correct": "Earth",
+      "distractors": [
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "explanation": "Earth is the third planet from the Sun and our home world.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_024",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet has the shortest day (rotation period)?",
+      "correct": "Jupiter",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Jupiter"
+      ],
+      "explanation": "Jupiter rotates once every 9.9 hours, faster than any other planet.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_025",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "All planets orbit the Sun in the same direction.",
+      "answer": false,
+      "explanation": "While most planets orbit counterclockwise, Venus and Uranus have retrograde rotation, making them appear to orbit differently.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_026",
+      "type": "identify_planet",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most beautiful ring system?",
+      "correct": "Saturn",
+      "distractors": [
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ],
+      "explanation": "Saturn's spectacular rings are the most visible and beautiful in the Solar System.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_027",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which planet has the strongest magnetic field?",
+      "correct": "Jupiter",
+      "options": [
+        "Earth",
+        "Jupiter",
+        "Saturn",
+        "Uranus"
+      ],
+      "explanation": "Jupiter has the strongest magnetic field of any planet in our Solar System.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_028",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Mars has evidence of ancient water on its surface.",
+      "answer": true,
+      "explanation": "Mars rovers have found evidence of dried riverbeds and lake beds.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_029",
+      "type": "identify_planet",
+      "difficulty": "easy",
+      "prompt": "Which planet is the brightest in the night sky?",
+      "correct": "Venus",
+      "distractors": [
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "explanation": "Venus is the brightest planet and often called the Morning or Evening Star.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_030",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most extreme seasons?",
+      "correct": "Uranus",
+      "options": [
+        "Earth",
+        "Mars",
+        "Uranus",
+        "Neptune"
+      ],
+      "explanation": "Uranus's extreme tilt causes seasons that last 21 years each.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_031",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Earth has one moon.",
+      "answer": true,
+      "explanation": "Earth has one natural satellite, the Moon.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_032",
+      "type": "identify_planet",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most complex weather patterns?",
+      "correct": "Jupiter",
+      "distractors": [
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ],
+      "explanation": "Jupiter has complex cloud bands, storms, and the Great Red Spot.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_033",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which planet has the highest surface gravity?",
+      "correct": "Jupiter",
+      "options": [
+        "Earth",
+        "Jupiter",
+        "Saturn",
+        "Neptune"
+      ],
+      "explanation": "Jupiter's massive size gives it the strongest surface gravity.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_034",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Neptune has rings, but they are very faint.",
+      "answer": true,
+      "explanation": "Neptune has a faint ring system that is difficult to observe.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_035",
+      "type": "identify_planet",
+      "difficulty": "easy",
+      "prompt": "Which planet is the smallest in our Solar System?",
+      "correct": "Mercury",
+      "distractors": [
+        "Mars",
+        "Venus",
+        "Earth"
+      ],
+      "explanation": "Mercury is the smallest planet, even smaller than some moons.",
+      "category": "planetary_size"
+    },
+    {
+      "id": "q_036",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most similar size to Earth?",
+      "correct": "Venus",
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Neptune"
+      ],
+      "explanation": "Venus is often called Earth's twin due to similar size and mass.",
+      "category": "planetary_size"
+    },
+    {
+      "id": "q_037",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "All gas giants have rings.",
+      "answer": true,
+      "explanation": "All four gas giants (Jupiter, Saturn, Uranus, and Neptune) have ring systems, though Jupiter's rings are very faint and difficult to observe.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_038",
+      "type": "identify_planet",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most explored surface beyond Earth?",
+      "correct": "Mars",
+      "distractors": [
+        "Venus",
+        "Mercury",
+        "Moon"
+      ],
+      "explanation": "Mars has been explored by multiple rovers and landers.",
+      "category": "planetary_exploration"
+    },
+    {
+      "id": "q_039",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which planet has the most eccentric orbit?",
+      "correct": "Mercury",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "explanation": "Mercury has the most elliptical orbit of all planets.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_040",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Saturn's moon Titan has lakes of liquid methane.",
+      "answer": true,
+      "explanation": "Titan has lakes and seas of liquid methane and ethane.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_041",
+      "type": "identify_planet",
+      "difficulty": "easy",
+      "prompt": "Which planet is the coldest in our Solar System?",
+      "correct": "Neptune",
+      "distractors": [
+        "Uranus",
+        "Saturn",
+        "Jupiter"
+      ],
+      "explanation": "Neptune is the coldest planet, with temperatures around -218°C.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_042",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most similar atmosphere to Earth?",
+      "correct": "Venus",
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Titan"
+      ],
+      "explanation": "Venus has a thick atmosphere, though it's mostly carbon dioxide.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_043",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "Jupiter has a solid surface.",
+      "answer": false,
+      "explanation": "Jupiter is a gas giant with no solid surface - it's all atmosphere.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_044",
+      "type": "identify_planet",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most volcanic activity in the Solar System?",
+      "correct": "Io",
+      "distractors": [
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "explanation": "Io, Jupiter's moon, is the most volcanically active body in the Solar System.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_045",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which planet has the most similar axial tilt to Earth?",
+      "correct": "Mars",
+      "options": [
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Jupiter"
+      ],
+      "explanation": "Mars has an axial tilt of 25 degrees, similar to Earth's 23.5 degrees.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_046",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "Uranus and Neptune are called ice giants.",
+      "answer": true,
+      "explanation": "Uranus and Neptune are classified as ice giants due to their composition.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_047",
+      "type": "identify_planet",
+      "difficulty": "easy",
+      "prompt": "Which planet is the most distant from the Sun?",
+      "correct": "Neptune",
+      "distractors": [
+        "Uranus",
+        "Saturn",
+        "Pluto"
+      ],
+      "explanation": "Neptune is the eighth and most distant planet from the Sun.",
+      "category": "planetary_order"
+    },
+    {
+      "id": "q_048",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most similar gravity to Earth?",
+      "correct": "Venus",
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Saturn"
+      ],
+      "explanation": "Venus has surface gravity about 90% of Earth's.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_049",
+      "type": "true_false",
+      "difficulty": "easy",
+      "prompt": "All planets have moons.",
+      "answer": false,
+      "explanation": "Mercury and Venus have no moons.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_050",
+      "type": "identify_planet",
+      "difficulty": "medium",
+      "prompt": "Which planet has the most similar day length to Earth?",
+      "correct": "Mars",
+      "distractors": [
+        "Venus",
+        "Mercury",
+        "Jupiter"
+      ],
+      "explanation": "Mars has a day length of 24.6 hours, very close to Earth's 24 hours.",
+      "category": "planetary_motion"
+    },
+    {
+      "id": "q_051",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Which planet has the most extreme temperature variations between day and night?",
+      "correct": "Mercury",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "explanation": "Mercury's temperature varies from -180°C at night to 430°C during the day.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_052",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "All gas giants have ring systems.",
+      "answer": true,
+      "explanation": "All four gas giants (Jupiter, Saturn, Uranus, and Neptune) have ring systems, though Jupiter's rings are extremely faint and barely visible.",
+      "category": "planetary_features"
+    },
+    {
+      "id": "q_053",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which planet was the first to be discovered with a telescope?",
+      "correct": "Uranus",
+      "options": [
+        "Neptune",
+        "Uranus",
+        "Pluto",
+        "Ceres"
+      ],
+      "explanation": "William Herschel discovered Uranus in 1781 using a telescope.",
+      "category": "planetary_discovery"
+    },
+    {
+      "id": "q_054",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Which space mission was the first to land humans on the Moon?",
+      "correct": "Apollo 11",
+      "options": [
+        "Apollo 11",
+        "Apollo 13",
+        "Gemini 7",
+        "Mercury 7"
+      ],
+      "explanation": "Apollo 11 landed the first humans on the Moon in 1969.",
+      "category": "space_missions"
+    },
+    {
+      "id": "q_055",
+      "type": "true_false",
+      "difficulty": "medium",
+      "prompt": "The Curiosity rover is still active on Mars.",
+      "answer": true,
+      "explanation": "Curiosity has been exploring Mars since 2012 and is still operational.",
+      "category": "space_missions"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2024-01-01",
+    "total_questions": 55,
+    "question_types": {
+      "identify_planet": 17,
+      "true_false": 17,
+      "multiple_choice": 19,
+      "numeric_compare": 2
+    },
+    "difficulty_distribution": {
+      "easy": 19,
+      "medium": 29,
+      "hard": 7
+    },
+    "categories": [
+      "planetary_features",
+      "planetary_motion",
+      "planetary_size",
+      "planetary_order",
+      "planetary_discovery",
+      "planetary_exploration",
+      "space_missions"
+    ],
+    "description": "Comprehensive quiz questions for Solar System Explorer app"
+  }
+}

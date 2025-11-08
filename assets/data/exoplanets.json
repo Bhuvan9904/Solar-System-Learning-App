@@ -1,0 +1,100 @@
+[
+  {
+    "planet": "Proxima Centauri b",
+    "aka": "Exoplanet",
+    "type": "exoplanet",
+    "order_from_sun": 1,
+    "ring_system": false,
+    "facts": {
+      "diameter_km": 11200,
+      "gravity_m_s2": 11.2,
+      "day_length_hours": -11.2,
+      "year_length_days": 11.2,
+      "tilt_deg": 0,
+      "distance_from_sun_au": 0.05,
+      "atmosphere": "Unknown; possibly thick, stripped by flares"
+    },
+    "moons": [],
+    "fun_fact": "Proxima b is the closest known exoplanet to Earth, orbiting the nearest star.",
+    "missions": ["ESO telescopes (2016 discovery)", "JWST observations"],
+    "texture_asset": "assets/planet_images/proxima_b.png",
+    "position": { "x": 0.0, "y": 0.0, "z": 0.0, "hint": "compute_from_ephemeris" },
+    "discovery_details": "Proxima Centauri b was discovered in 2016 by a team led by Guillem Anglada-Escudé using Doppler spectroscopy on ESO telescopes. Initial hints came in 2013, but confirmation came from the Pale Red Dot project. It is the closest known exoplanet, orbiting Proxima Centauri, the nearest star to the Sun.\n\nThe discovery drew interest in the Alpha Centauri system and is considered one of the major exoplanet finds, boosting studies on habitability around red dwarfs.",
+    "surface_details": "Proxima b is likely a rocky super-Earth, with a mass 1.07 Earths and radius about 1.1 Earths. It may be tidally locked, with one side in perpetual day and the other night. Surface conditions are unknown, but flares from the host star could make it inhospitable.\n\nModels suggest possible oceans or ice, but high radiation may strip any surface features. No direct imaging exists, so details are inferred.",
+    "atmosphere_details": "Proxima b's atmosphere is unknown, but models suggest it could be stripped by stellar flares from the red dwarf host. If present, it might be thick with greenhouse gases or thin like Mars. UV and X-ray emissions could destroy ozone, making the surface uninhabitable.\n\nObservations rule out a hydrogen-dominated atmosphere, but water vapor or CO2 are possible. Habitability depends on magnetic field protection.",
+    "mission_details": [
+      {
+        "name": "ESO telescopes (2016 discovery)",
+        "description": "The discovery used HARPS and UVES on ESO telescopes to detect radial velocity wobbles. It was aimed at finding planets around the closest star. Findings confirmed a habitable-zone planet, sparking interest in red dwarf systems. Involved Europe (ESO).\n\nNo vehicle, ground-based observation."
+      },
+      {
+        "name": "JWST observations",
+        "description": "JWST is observing Proxima b to search for atmosphere and biosignatures. Objectives include transit spectroscopy for composition. Ongoing, led by NASA/ESA/CSA."
+      }
+    ]
+  },
+  {
+    "planet": "Kepler-452b",
+    "aka": "Exoplanet",
+    "type": "exoplanet",
+    "order_from_sun": 1,
+    "ring_system": false,
+    "facts": {
+      "diameter_km": 21000,
+      "gravity_m_s2": 19.6,
+      "day_length_hours": 0,
+      "year_length_days": 385,
+      "tilt_deg": 0,
+      "distance_from_sun_au": 1.04,
+      "atmosphere": "Unknown; possibly thick greenhouse"
+    },
+    "moons": [],
+    "fun_fact": "Kepler-452b is the first Earth-size planet in the habitable zone of a Sun-like star.",
+    "missions": ["Kepler (2015 discovery)"],
+    "texture_asset": "assets/planet_images/kepler_452b.png",
+    "position": { "x": 0.0, "y": 0.0, "z": 0.0, "hint": "compute_from_ephemeris" },
+    "discovery_details": "Kepler-452b was discovered in 2015 by NASA's Kepler mission using transit method, detecting dips in starlight. It is the first near-Earth-size planet in the habitable zone of a G-type star like the Sun. Announced on July 23, 2015, it is 1,800 light-years away.\n\nThe discovery marked 20 years since the first exoplanet around a Sun-like star, highlighting progress in finding Earth analogs.",
+    "surface_details": "Kepler-452b is a super-Earth, 1.6 times Earth's radius, likely rocky but possibly with thick atmosphere or oceans. Surface gravity is higher, about 2g, and it may have volcanoes or water. Models suggest it could be undergoing runaway greenhouse effect.\n\nNo direct data, but age of 6 billion years implies evolved geology, perhaps with continents or global ocean.",
+    "atmosphere_details": "Atmosphere is unknown, but models suggest thick with greenhouse gases, leading to Venus-like heat. It receives 10% more energy than Earth, potentially boiling water. Composition may include CO2, water vapor.\n\nHabitability uncertain; JWST could detect molecules like water or oxygen.",
+    "mission_details": [
+      {
+        "name": "Kepler (2015 discovery)",
+        "description": "Kepler telescope monitored starlight for transits to find planets. Objective: survey for Earth-like worlds. Findings: confirmed Kepler-452b in habitable zone. Vehicle: space telescope, USA (NASA).\n\nData from 2009-2013, analyzed to find 1,030 confirmed planets."
+      }
+    ]
+  },
+  {
+    "planet": "TRAPPIST-1e",
+    "aka": "Exoplanet",
+    "type": "exoplanet",
+    "order_from_sun": 4,
+    "ring_system": false,
+    "facts": {
+      "diameter_km": 11600,
+      "gravity_m_s2": 9.1,
+      "day_length_hours": -6.1,
+      "year_length_days": 6.1,
+      "tilt_deg": 0,
+      "distance_from_sun_au": 0.03,
+      "atmosphere": "Compact, possibly water-rich"
+    },
+    "moons": [],
+    "fun_fact": "TRAPPIST-1e is one of seven rocky planets in a system 40 light-years away, with three in the habitable zone.",
+    "missions": ["Spitzer (2017 discovery)", "JWST observations"],
+    "texture_asset": "assets/planet_images/trappist_1e.png",
+    "position": { "x": 0.0, "y": 0.0, "z": 0.0, "hint": "compute_from_ephemeris" },
+    "discovery_details": "TRAPPIST-1e was discovered in 2017 by a team led by Michaël Gillon using Spitzer and ground telescopes, part of seven planets around TRAPPIST-1. Initial three planets in 2016, full system announced February 22, 2017. It is in the habitable zone.\n\nThe system is the most studied after our own, with JWST data in 2023 showing no thick atmosphere on b, but e is prime for habitability studies.",
+    "surface_details": "TRAPPIST-1e is rocky, 0.92 Earth radius, 0.69 Earth mass, likely with oceans or ice. Tidally locked, perpetual twilight. Surface may have water, but models vary from ocean world to dry rock.\n\nArtists conceive it as watery with sister planets visible in sky. Density suggests volatile-rich composition.",
+    "atmosphere_details": "Atmosphere lacks hydrogen-dominated, likely compact like Earth's. Possible water vapor, CO2. JWST rules out thick H2, raising habitability chances. No cloud-free H2, but could have O2 or methane.\n\nWinds and chemistry influenced by red dwarf star, potential for microbial life if water present.",
+    "mission_details": [
+      {
+        "name": "Spitzer (2017 discovery)",
+        "description": "Spitzer telescope detected transits to find seven Earth-size planets. Objective: search for rocky worlds around cool stars. Findings: three in habitable zone, densities suggest rock/ice composition. Vehicle: space telescope, USA (NASA).\n\nData from Spitzer and Kepler refined masses and orbits."
+      },
+      {
+        "name": "JWST observations",
+        "description": "JWST is studying atmospheres for biosignatures. Objectives: detect water, methane, O2. Ongoing since 2023, led by NASA/ESA/CSA. Findings: no thick atmosphere on b, e promising for ocean world."
+      }
+    ]
+  }
+]

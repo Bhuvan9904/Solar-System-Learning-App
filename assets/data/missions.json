@@ -1,0 +1,358 @@
+{
+  "missions": [
+    {
+      "id": "mariner_10",
+      "name": "Mariner 10",
+      "target": "Mercury",
+      "agency": "NASA",
+      "launch_date": "1973-11-03",
+      "end_date": "1975-03-24",
+      "mission_type": "Flyby",
+      "status": "Completed",
+      "description": "First spacecraft to visit Mercury, mapped 45% of its surface",
+      "achievements": [
+        "First flyby of Mercury",
+        "Discovered magnetic field",
+        "Mapped surface features",
+        "Studied solar wind interaction"
+      ],
+      "instruments": [
+        "Television cameras",
+        "Infrared radiometer",
+        "Ultraviolet spectrometer",
+        "Plasma analyzer"
+      ],
+      "key_discoveries": [
+        "Mercury has a magnetic field",
+        "Surface heavily cratered like the Moon",
+        "Extreme temperature variations",
+        "No atmosphere detected"
+      ]
+    },
+    {
+      "id": "messenger",
+      "name": "MESSENGER",
+      "target": "Mercury",
+      "agency": "NASA",
+      "launch_date": "2004-08-03",
+      "end_date": "2015-04-30",
+      "mission_type": "Orbiter",
+      "status": "Completed",
+      "description": "First spacecraft to orbit Mercury, completed global mapping",
+      "achievements": [
+        "First orbital mission to Mercury",
+        "Discovered water ice in craters",
+        "Mapped entire surface",
+        "Studied magnetic field",
+        "Analyzed surface composition"
+      ],
+      "instruments": [
+        "Mercury Dual Imaging System",
+        "Gamma-Ray and Neutron Spectrometer",
+        "Magnetometer",
+        "Mercury Laser Altimeter"
+      ],
+      "key_discoveries": [
+        "Water ice in permanently shadowed craters",
+        "Evidence of volcanic activity",
+        "Surface composition analysis",
+        "Magnetic field structure"
+      ]
+    },
+    {
+      "id": "venera_7",
+      "name": "Venera 7",
+      "target": "Venus",
+      "agency": "Soviet Union",
+      "launch_date": "1970-08-17",
+      "end_date": "1970-12-15",
+      "mission_type": "Lander",
+      "status": "Completed",
+      "description": "First successful landing on Venus",
+      "achievements": [
+        "First soft landing on Venus",
+        "Transmitted data for 23 minutes",
+        "Confirmed extreme surface conditions",
+        "Measured atmospheric pressure"
+      ],
+      "instruments": [
+        "Temperature sensors",
+        "Pressure sensors",
+        "Atmospheric composition analyzer"
+      ],
+      "key_discoveries": [
+        "Surface temperature: 462°C",
+        "Atmospheric pressure: 90 times Earth's",
+        "Hostile surface environment",
+        "Thick carbon dioxide atmosphere"
+      ]
+    },
+    {
+      "id": "magellan",
+      "name": "Magellan",
+      "target": "Venus",
+      "agency": "NASA",
+      "launch_date": "1989-05-04",
+      "end_date": "1994-10-13",
+      "mission_type": "Orbiter",
+      "status": "Completed",
+      "description": "Mapped 98% of Venus surface using radar",
+      "achievements": [
+        "Complete surface mapping",
+        "Discovered volcanic features",
+        "Studied surface geology",
+        "Analyzed atmospheric dynamics"
+      ],
+      "instruments": [
+        "Synthetic Aperture Radar",
+        "Altimeter",
+        "Radiometer"
+      ],
+      "key_discoveries": [
+        "98% of Venus surface mapped",
+        "Evidence of recent volcanic activity",
+        "Complex geological features",
+        "Surface age estimation"
+      ]
+    },
+    {
+      "id": "apollo_11",
+      "name": "Apollo 11",
+      "target": "Moon",
+      "agency": "NASA",
+      "launch_date": "1969-07-16",
+      "end_date": "1969-07-24",
+      "mission_type": "Manned Landing",
+      "status": "Completed",
+      "description": "First human landing on the Moon",
+      "achievements": [
+        "First human on Moon",
+        "Collected lunar samples",
+        "Deployed scientific instruments",
+        "Historic achievement"
+      ],
+      "crew": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Michael Collins"
+      ],
+      "key_discoveries": [
+        "Lunar surface composition",
+        "Moon rock analysis",
+        "Lunar environment data",
+        "Human spaceflight capabilities"
+      ]
+    },
+    {
+      "id": "viking_1",
+      "name": "Viking 1",
+      "target": "Mars",
+      "agency": "NASA",
+      "launch_date": "1975-08-20",
+      "end_date": "1982-11-13",
+      "mission_type": "Lander and Orbiter",
+      "status": "Completed",
+      "description": "First successful Mars landing and surface operations",
+      "achievements": [
+        "First successful landing on Mars",
+        "Life detection experiments",
+        "Surface imaging",
+        "Atmospheric analysis"
+      ],
+      "instruments": [
+        "Cameras",
+        "Biology experiments",
+        "Meteorology sensors",
+        "Seismometer"
+      ],
+      "key_discoveries": [
+        "Mars surface conditions",
+        "No evidence of life found",
+        "Atmospheric composition",
+        "Surface geology"
+      ]
+    },
+    {
+      "id": "curiosity",
+      "name": "Curiosity",
+      "target": "Mars",
+      "agency": "NASA",
+      "launch_date": "2011-11-26",
+      "end_date": "Present",
+      "mission_type": "Rover",
+      "status": "Active",
+      "description": "Advanced rover studying Mars habitability",
+      "achievements": [
+        "Evidence of ancient lake",
+        "Organic compounds found",
+        "Radiation measurements",
+        "Climate data collection"
+      ],
+      "instruments": [
+        "ChemCam",
+        "Sample Analysis at Mars",
+        "Radiation Assessment Detector",
+        "Mast Camera"
+      ],
+      "key_discoveries": [
+        "Ancient lake environment",
+        "Organic molecules",
+        "Radiation levels for human missions",
+        "Evidence of past water"
+      ]
+    },
+    {
+      "id": "perseverance",
+      "name": "Perseverance",
+      "target": "Mars",
+      "agency": "NASA",
+      "launch_date": "2020-07-30",
+      "end_date": "Present",
+      "mission_type": "Rover",
+      "status": "Active",
+      "description": "Latest rover searching for signs of ancient life",
+      "achievements": [
+        "Sample collection",
+        "Ingenuity helicopter",
+        "Ancient river delta exploration",
+        "Oxygen production experiment"
+      ],
+      "instruments": [
+        "SuperCam",
+        "PIXL",
+        "SHERLOC",
+        "MOXIE"
+      ],
+      "key_discoveries": [
+        "Ancient river delta",
+        "Sample collection for return",
+        "Helicopter flight on Mars",
+        "Oxygen production from CO2"
+      ]
+    },
+    {
+      "id": "pioneer_10",
+      "name": "Pioneer 10",
+      "target": "Jupiter",
+      "agency": "NASA",
+      "launch_date": "1972-03-03",
+      "end_date": "2003-01-23",
+      "mission_type": "Flyby",
+      "status": "Completed",
+      "description": "First flyby of Jupiter",
+      "achievements": [
+        "First Jupiter encounter",
+        "Discovered radiation belts",
+        "Studied magnetic field",
+        "Pioneered deep space exploration"
+      ],
+      "instruments": [
+        "Imaging photopolarimeter",
+        "Magnetometer",
+        "Plasma analyzer",
+        "Cosmic ray telescope"
+      ],
+      "key_discoveries": [
+        "Jupiter's radiation belts",
+        "Magnetic field structure",
+        "Atmospheric composition",
+        "Moon discoveries"
+      ]
+    },
+    {
+      "id": "juno",
+      "name": "Juno",
+      "target": "Jupiter",
+      "agency": "NASA",
+      "launch_date": "2011-08-05",
+      "end_date": "Present",
+      "mission_type": "Orbiter",
+      "status": "Active",
+      "description": "Studying Jupiter's atmosphere and magnetosphere",
+      "achievements": [
+        "Polar orbit of Jupiter",
+        "Atmospheric composition",
+        "Magnetic field mapping",
+        "Core structure analysis"
+      ],
+      "instruments": [
+        "Microwave Radiometer",
+        "Jovian Auroral Distributions Experiment",
+        "Magnetometer",
+        "JunoCam"
+      ],
+      "key_discoveries": [
+        "Jupiter's core structure",
+        "Atmospheric dynamics",
+        "Magnetic field complexity",
+        "Polar auroras"
+      ]
+    },
+    {
+      "id": "cassini",
+      "name": "Cassini",
+      "target": "Saturn",
+      "agency": "NASA/ESA/ASI",
+      "launch_date": "1997-10-15",
+      "end_date": "2017-09-15",
+      "mission_type": "Orbiter",
+      "status": "Completed",
+      "description": "13-year study of Saturn system",
+      "achievements": [
+        "Huygens Titan landing",
+        "Enceladus ocean discovery",
+        "Ring structure analysis",
+        "Saturn storm studies"
+      ],
+      "instruments": [
+        "Composite Infrared Spectrometer",
+        "Imaging Science Subsystem",
+        "Cassini Plasma Spectrometer",
+        "Radio and Plasma Wave Science"
+      ],
+      "key_discoveries": [
+        "Enceladus subsurface ocean",
+        "Titan's methane lakes",
+        "Ring structure details",
+        "Saturn's hexagon storm"
+      ]
+    },
+    {
+      "id": "voyager_2",
+      "name": "Voyager 2",
+      "target": "Uranus, Neptune",
+      "agency": "NASA",
+      "launch_date": "1977-08-20",
+      "end_date": "Present",
+      "mission_type": "Flyby",
+      "status": "Active",
+      "description": "Only spacecraft to visit Uranus and Neptune",
+      "achievements": [
+        "First and only Uranus flyby",
+        "First and only Neptune flyby",
+        "Discovered new moons",
+        "Studied atmosphere and rings"
+      ],
+      "instruments": [
+        "Imaging Science Subsystem",
+        "Ultraviolet Spectrometer",
+        "Infrared Interferometer",
+        "Magnetometer"
+      ],
+      "key_discoveries": [
+        "Uranus's tilted rotation",
+        "Neptune's Great Dark Spot",
+        "New moons discovered",
+        "Ring system details"
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2024-01-01",
+    "total_missions": 12,
+    "agencies": ["NASA", "Soviet Union", "ESA", "ASI"],
+    "mission_types": ["Flyby", "Orbiter", "Lander", "Rover", "Manned Landing"],
+    "description": "Comprehensive space mission data for Solar System Explorer app"
+  }
+}

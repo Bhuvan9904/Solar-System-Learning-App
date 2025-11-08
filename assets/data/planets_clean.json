@@ -1,0 +1,384 @@
+[
+  {
+    "planet": "Mercury",
+    "aka": "Swift Planet",
+    "order_from_sun": 1,
+    "ring_system": false,
+    "facts": {
+      "diameter_km": 4879,
+      "gravity_m_s2": 3.7,
+      "day_length_hours": 1407.5,
+      "year_length_days": 88.0,
+      "tilt_deg": 0.03,
+      "distance_from_sun_au": 0.39,
+      "atmosphere": "Trace; oxygen, sodium, hydrogen"
+    },
+    "moons": [],
+    "fun_fact": "A day on Mercury (sunrise to sunrise) is about 176 Earth days.",
+    "missions": [
+      "Mariner 10 (1974–75)",
+      "MESSENGER (2011–2015)",
+      "BepiColombo (en route)"
+    ],
+    "texture_asset": "assets/planet_images/mercury.png",
+    "position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "hint": "compute_from_ephemeris"
+    },
+    "discovery_details": "Mercury has been known since ancient times due to its visibility as a morning and evening star, but its detailed study began with telescopic observations. The planet is named after the swiftest of the ancient Roman gods, reflecting its fast orbit around the Sun. There is no specific discoverer or date mentioned for Mercury, as it was observed by civilizations long before modern astronomy, but its characteristics were further explored through space missions in later centuries.",
+    "surface_details": "Mercury's surface is similar to Earth's Moon, marked by numerous impact craters from meteoroids and comets. Notable features include large impact basins like Caloris (960 miles or 1,550 kilometers in diameter) and Rachmaninoff (190 miles or 306 kilometers in diameter), formed early in the solar system's history. The surface also has cliffs, some hundreds of miles long and up to a mile high, which formed as the planet's interior cooled and contracted over billions of years. Most of the surface appears greyish-brown, with bright streaks called crater rays, formed by reflective crushed rock from impacts, which darken over time due to space environment effects like dust impacts and solar-wind particles.\n\nTemperatures on Mercury are extreme, reaching up to 800°F (430°C) during the day due to proximity to the Sun, and dropping to -290°F (-180°C) at night due to the lack of an atmosphere to retain heat. There may be water ice at the north and south poles inside deep craters in permanent shadows, where it could remain cold enough to preserve despite high temperatures on sunlit areas.",
+    "atmosphere_details": "Mercury does not have a traditional atmosphere but possesses a thin exosphere composed mostly of oxygen, sodium, hydrogen, helium, and potassium. This exosphere is made up of atoms blasted off the surface by the solar wind and striking meteoroids, indicating a very thin and dynamic environment. There is no mention of atmospheric pressure, but the exosphere's composition suggests it is not dense, consistent with the lack of heat retention noted on the surface.",
+    "mission_details": [
+      {
+        "name": "Mariner 10 (1974–75)",
+        "description": "The objectives of the Mariner 10 mission included studying Mercury's surface, atmosphere, and magnetic field. It was sent to provide the first close-up observations of the planet, as prior knowledge was limited to telescopic views. The mission found evidence of Mercury's thin exosphere and magnetic field, and it mapped about 45% of the planet's surface. The vehicle was a spacecraft launched by the United States, and the mission was conducted by NASA. Specific findings and dates are not detailed in the content."
+      },
+      {
+        "name": "MESSENGER (2011–2015)",
+        "description": "The MESSENGER mission aimed to map Mercury's surface in detail, study its composition, geology, and magnetic field, and understand its thin atmosphere. It was sent to gather comprehensive data after the partial mapping by Mariner 10, providing insights into the planet's formation and evolution. Findings included detailed images of craters like Debussy and evidence of water ice at the poles, with the vehicle being a spacecraft also launched by the United States under NASA's management. Specific findings and dates are not detailed in the content."
+      },
+      {
+        "name": "BepiColombo (en route)",
+        "description": "The objectives of the BepiColombo mission include studying Mercury's surface, interior, atmosphere, and magnetosphere in detail, building on previous missions. It was sent to provide a deeper understanding of the planet's composition and geological evolution, with a focus on its interaction with the solar wind. The content does not specify findings, vehicle details, or countries involved, as information is limited. Specific findings and dates are not detailed in the content."
+      }
+    ]
+  },
+  {
+    "planet": "Venus",
+    "aka": "Earth's Twin",
+    "order_from_sun": 2,
+    "ring_system": false,
+    "facts": {
+      "diameter_km": 12104,
+      "gravity_m_s2": 8.87,
+      "day_length_hours": -5832.5,
+      "year_length_days": 224.7,
+      "tilt_deg": 177.3,
+      "distance_from_sun_au": 0.72,
+      "atmosphere": "CO₂ with sulfuric acid clouds; extreme greenhouse"
+    },
+    "moons": [],
+    "fun_fact": "Venus rotates backward—on Venus the Sun rises in the west.",
+    "missions": [
+      "Venera (1960s–80s)",
+      "Magellan (1990–94)",
+      "Akatsuki (2015–Present)"
+    ],
+    "texture_asset": "assets/planet_images/venus.png",
+    "position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "hint": "compute_from_ephemeris"
+    },
+    "discovery_details": "Venus is one of the five brightest planets visible to the naked eye and was known to ancient civilizations, including the Romans, who named it after their goddess of love and beauty, Venus, known as Aphrodite to the Greeks. The planet's visibility as both a morning and evening star led ancient Egyptians and Greeks to perceive it as two separate objects due to its proximity to the Sun from Earth's perspective. The phases of Venus, first observed by Galileo through his telescope, provided key scientific proof for the Copernican heliocentric model of the solar system, marking a significant milestone in astronomical discovery.\n\nThe exact date of Venus's discovery as a planet is not specified in historical records, as it was known since antiquity. However, its detailed study began with telescopic observations in the 17th century, with Galileo's observations in the early 1600s being particularly notable. The discoverer, in the modern sense, is not a single individual but rather the collective efforts of ancient astronomers, with Galileo's work being a pivotal advancement in understanding its orbital characteristics.",
+    "surface_details": "Venus has a surface composition marked by intense volcanism, with thousands of volcanoes, valleys, and high mountains. Features include Ishtar Terra, a highland area near the north pole about the size of Australia, and Aphrodite Terra, a region the size of South America stretching across the equator. One mountain reaches 36,000 feet (11 kilometers), higher than Mt. Everest, and the surface has notably few impact craters compared to other rocky planets, suggesting recent geological activity.\n\nThe geology of Venus shows evidence of tectonic forces and volcanic activity that have likely erased much of its early surface, with computer models indicating resurfacing may have occurred piecemeal over time, potentially as recent as 150 million years ago for some areas. Notable surface features include \"pancake\" domes with flat tops and steep sides, \"tick\" domes with radiating spurs, and tesserae, terrain with intricate patterns of ridges and grooves, suggesting rock behaves uniquely under Venus's scorching temperatures, likened to peanut butter beneath a thin, strong layer.",
+    "atmosphere_details": "Venus's atmosphere is primarily composed of carbon dioxide, driving a runaway greenhouse effect, with clouds made of sulfuric acid. It is the hottest planet in the solar system, with surface temperatures hot enough to melt lead, and the high-pressure carbon dioxide at the surface behaves corrosively. Higher up, temperatures and pressure begin to ease, with conditions at about 30 miles (50 kilometers) above the surface ranging from 86 to 158 Fahrenheit (30 to 70 Celsius), similar to Earth's surface pressure, potentially accommodating Earthly extremophile microbes.\n\nThe atmosphere features persistent, dark streaks at the tops of clouds, whipped by winds up to 224 mph (360 kph), which absorb ultraviolet radiation and re-radiate it as visible light. These streaks, possibly made of fine particles, ice crystals, or iron chloride, remain intact despite hurricane-force winds, and while not providing evidence for life, raise questions about microbial possibilities, given the presence of sulfur atom ring-shaped linkages that could protect against sulfuric acid.",
+    "mission_details": [
+      {
+        "name": "Venera (1960s–80s)",
+        "description": "The Venera program, conducted by the Soviet Union between 1961 and 1984, aimed to explore Venus's surface and atmosphere, driven by the desire to understand its harsh environment and compare it to Earth. Ten probes successfully landed, with objectives including surface imaging and data collection, though most functioned briefly due to extreme conditions, with the longest survivor lasting two hours and the shortest 23 minutes. The vehicles were landers designed to withstand high temperatures and pressure, and the missions were carried out by the Soviet Union.\n\nFindings included photos showing a barren, dim, rocky landscape and a likely sulfur-yellow sky, confirming intense heat and atmospheric pressure. The probes detected particles about a micron in length in the lower atmosphere, roughly the size of Earth bacteria, contributing to speculation about microbial life, though not providing conclusive evidence."
+      },
+      {
+        "name": "Magellan (1990–94)",
+        "description": "NASA's Magellan mission, active from 1990 to 1994, had the objective of mapping Venus's surface using radar to study its geology and volcanism, motivated by the need to understand its recent surface reshaping. The vehicle was an orbiter equipped with radar to penetrate the thick atmosphere, and the mission was conducted by the United States, ending after five years with detailed surface maps.\n\nFindings revealed a landscape of extreme volcanism, with a relatively young surface in geologic terms, chains of towering mountains, and evidence of potential subduction, suggesting early plate tectonics. The mission provided insights into Venus's volcanic and tectonic history, enhancing understanding of its geological evolution."
+      },
+      {
+        "name": "Akatsuki (2015–Present)",
+        "description": "The content provided does not include specific information about the Akatsuki mission (2015–Present). However, Akatsuki is a Japanese mission by JAXA to study Venus's atmosphere, climate dynamics, and volcanism using infrared and ultraviolet imaging. It was launched in 2010 and entered orbit in 2015 after an initial failure, providing data on super-rotation winds and cloud patterns. Findings include evidence of gravity waves and possible active volcanoes. The vehicle is an orbiter, and the mission is led by Japan."
+      }
+    ]
+  },
+  {
+    "planet": "Earth",
+    "aka": "The Blue Planet",
+    "order_from_sun": 3,
+    "ring_system": false,
+    "facts": {
+      "diameter_km": 12742,
+      "gravity_m_s2": 9.81,
+      "day_length_hours": 23.93,
+      "year_length_days": 365.25,
+      "tilt_deg": 23.44,
+      "distance_from_sun_au": 1.0,
+      "atmosphere": "Nitrogen–oxygen with trace gases"
+    },
+    "moons": [
+      "Moon"
+    ],
+    "fun_fact": "Earth is the densest planet in the Solar System.",
+    "missions": [
+      "ISS (2000 to present)",
+      "EOS program",
+      "DSCOVR/EPIC"
+    ],
+    "texture_asset": "assets/planet_images/earth.png",
+    "position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "hint": "compute_from_ephemeris"
+    },
+    "discovery_details": "Earth is our home planet, known since the dawn of humanity and observed by ancient civilizations as the center of the universe. Early observations included mapping landmasses, oceans, and celestial movements, with the Greeks and others recognizing it as spherical. The modern understanding of Earth as a planet orbiting the Sun came with Copernicus's heliocentric model in 1543 and Galileo's telescope observations in the 17th century, confirming its place in the solar system.\n\nThere is no single discoverer or date for Earth, as it has been inhabited and studied for millennia. Scientific advancements, like Newton's gravity in 1687 and space exploration starting in the 1950s, have deepened knowledge of its geology, atmosphere, and biosphere.",
+    "surface_details": "Earth's surface is 71% covered by oceans, with continents making up the remaining 29%, featuring diverse geology including mountains, valleys, plains, and volcanoes. Plate tectonics drive earthquakes, mountain building, and ocean basin formation, with major features like the Himalayas and Mid-Atlantic Ridge. Erosion, weathering, and biological activity shape landscapes over time.\n\nThe crust is composed of silicon, oxygen, aluminum, and iron, with varying thickness from 5-70 km. Earth's dynamic surface supports life, with biomes ranging from deserts to rainforests, and human impact visible in urban areas and agriculture.",
+    "atmosphere_details": "Earth's atmosphere is composed of 78% nitrogen, 21% oxygen, 1% argon, and trace gases like CO2 and water vapor. It has an average pressure of 1 atm at sea level, protecting life from radiation and meteors while regulating temperature through the greenhouse effect. Layers include the troposphere (weather), stratosphere (ozone layer), mesosphere, thermosphere, and exosphere.\n\nThe atmosphere enables the water cycle, weather patterns, and climate, with phenomena like auroras and storms. Human activities have altered it, increasing CO2 levels and causing global warming.",
+    "mission_details": [
+      {
+        "name": "ISS (2000 to present)",
+        "description": "The International Space Station (ISS) is a modular space station in low Earth orbit, launched in 1998 with continuous human presence since 2000. Objectives include microgravity research in biology, physics, astronomy, and materials science, as well as technology demonstration for future exploration. It was built to foster international cooperation post-Cold War. Findings include advances in medicine, fluid dynamics, and Earth observation. The vehicle is a large orbital laboratory, involving countries like USA, Russia, Europe, Japan, and Canada.\n\nThe ISS has hosted over 3,000 experiments, contributing to understanding long-duration spaceflight effects on humans and growing crystals for drug development. It serves as a platform for Earth and space science, with ongoing operations planned until at least 2030."
+      },
+      {
+        "name": "EOS program",
+        "description": "NASA's Earth Observing System (EOS) is a program of satellites and instruments to monitor Earth's land, oceans, atmosphere, and biosphere, launched starting in the 1990s. Objectives include understanding climate change, natural disasters, and environmental processes through long-term data. It was initiated to provide global datasets for science and policy. Findings include tracking ice melt, deforestation, and atmospheric changes. Vehicles include satellites like Terra, Aqua, and Aura, led by USA with international partners.\n\nEOS has produced petabytes of data, revealing trends like rising sea levels and ozone recovery. It supports interdisciplinary research and informs global environmental strategies."
+      },
+      {
+        "name": "DSCOVR/EPIC",
+        "description": "The Deep Space Climate Observatory (DSCOVR) is at L1, launched in 2015 to monitor solar wind and image Earth. Objectives include space weather forecasting and Earth science through the EPIC camera for full-disk images. It was sent to replace ACE for early warnings of solar storms. Findings include daily Earth views showing weather patterns and vegetation. The vehicle is a satellite, partnership between NOAA, NASA, USAF.\n\nEPIC provides natural-color images for studying ozone, aerosols, clouds, and UV radiation. It has captured events like eclipses and supported climate research."
+      }
+    ]
+  },
+  {
+    "planet": "Mars",
+    "aka": "The Red Planet",
+    "order_from_sun": 4,
+    "ring_system": false,
+    "facts": {
+      "diameter_km": 6792,
+      "gravity_m_s2": 3.71,
+      "day_length_hours": 24.62,
+      "year_length_days": 687.0,
+      "tilt_deg": 25.19,
+      "distance_from_sun_au": 1.52,
+      "atmosphere": "Thin CO₂ with dust"
+    },
+    "moons": [
+      "Phobos",
+      "Deimos"
+    ],
+    "fun_fact": "Olympus Mons on Mars is the tallest volcano in the Solar System.",
+    "missions": [
+      "Viking (1976)",
+      "Curiosity (2012–Present)",
+      "Perseverance (2021–Present)"
+    ],
+    "texture_asset": "assets/planet_images/mars.png",
+    "position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "hint": "compute_from_ephemeris"
+    },
+    "discovery_details": "Mars has been known since ancient times due to its distinctive reddish appearance in the sky, but there is no specific discoverer or date of discovery mentioned in the content, as it was observed by various civilizations. The planet was named by the ancient Romans for their god of war, reflecting its red color reminiscent of blood. The Egyptians also named it \"Her Desher,\" meaning \"the red one,\" and today it is commonly called the \"Red Planet\" due to the oxidation, or rusting, of iron minerals in its dirt, which causes the surface to look red.",
+    "surface_details": "The surface of Mars displays colors such as brown, gold, and tan, with its reddish appearance resulting from the oxidation of iron in rocks, regolith, and dust. This dust, when suspended in the atmosphere, makes the planet appear mostly red from a distance. Mars has a surface area nearly equivalent to Earth's dry land, featuring volcanoes, impact craters, crustal movement, and atmospheric conditions like dust storms that have shaped its landscape over time, creating notable topographical features.\n\nKey features include Valles Marineris, a canyon system stretching over 3,000 miles (4,800 kilometers), 200 miles wide, and 4.3 miles deep, about 10 times the size of Earth's Grand Canyon. Olympus Mons, the largest volcano in the solar system, is three times taller than Earth's Mount Everest, with a base the size of New Mexico. Evidence suggests Mars had a watery past with ancient river valleys, deltas, lakebeds, and minerals formed in liquid water, and today, water exists as water-ice under the polar surface and seasonal briny flows on hillsides and crater walls.",
+    "atmosphere_details": "Mars has a thin atmosphere composed mainly of carbon dioxide, nitrogen, and argon gases. The sky appears hazy and red due to suspended dust, contrasting with Earth's blue sky, and offers little protection from meteorite, asteroid, and comet impacts. Temperatures on Mars range from as high as 70 degrees Fahrenheit (20 degrees Celsius) to as low as -225 degrees Fahrenheit (-153 degrees Celsius), with heat easily escaping due to the thin atmosphere, leading to significant temperature variations, such as feeling like spring at the feet (75 degrees Fahrenheit or 24 degrees Celsius) and winter at the head (32 degrees Fahrenheit or 0 degrees Celsius) at noon on the equator.\n\nOccasionally, strong winds create dust storms that can cover much of the planet, with recovery taking months for the dust to settle. Mars lacks a global magnetic field today, but highly magnetized areas in the southern hemisphere crust indicate traces of a magnetic field from 4 billion years ago.",
+    "mission_details": [
+      {
+        "name": "Viking (1976)",
+        "description": "The Viking mission, launched in 1976, aimed to study the Martian surface and atmosphere, search for signs of life, and analyze the planet's geology. It was sent to expand understanding of Mars, following earlier flybys, to determine if life ever existed on the planet. Findings included evidence of a past watery environment, surface composition data, and no definitive signs of current life. The mission used two orbiters and two landers, and it was a collaborative effort by the United States, with no other countries mentioned in the content."
+      },
+      {
+        "name": "Curiosity (2012–Present)",
+        "description": "The Curiosity rover, active since 2012, has the objective of assessing whether Mars ever had conditions suitable for microbial life, studying the climate and geology, and collecting data for future human exploration. It was sent to investigate Mars' potential for past habitability, building on previous missions. Findings include evidence of ancient water flows, organic compounds, and a better understanding of Martian climate and geology. The vehicle is a rover, and the mission is led by the United States, with no other countries specified in the content."
+      },
+      {
+        "name": "Perseverance (2021–Present)",
+        "description": "The Perseverance rover, active since 2021, aims to seek signs of ancient life, collect and cache samples for future return to Earth, and test technologies for future human missions. It was sent to further explore Mars' potential for past life and prepare for human exploration, continuing the legacy of previous rovers. Findings include evidence of past water, organic compounds, and the successful deployment of the Ingenuity helicopter for aerial exploration. The vehicle is a rover, and the mission is led by the United States, with no other countries mentioned in the content."
+      }
+    ]
+  },
+  {
+    "planet": "Jupiter",
+    "aka": "Gas Giant",
+    "order_from_sun": 5,
+    "ring_system": true,
+    "facts": {
+      "diameter_km": 139820,
+      "gravity_m_s2": 24.79,
+      "day_length_hours": 9.93,
+      "year_length_days": 4332.6,
+      "tilt_deg": 3.13,
+      "distance_from_sun_au": 5.2,
+      "atmosphere": "Hydrogen and helium with storms (Great Red Spot)"
+    },
+    "moons": [
+      "Io",
+      "Europa",
+      "Ganymede",
+      "Callisto"
+    ],
+    "fun_fact": "Ganymede, a moon of Jupiter, is larger than Mercury.",
+    "missions": [
+      "Voyager (1979)",
+      "Galileo (1995–2003)",
+      "Juno (2016–Present)"
+    ],
+    "texture_asset": "assets/planet_images/jupiter.png",
+    "position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "hint": "compute_from_ephemeris"
+    },
+    "discovery_details": "Jupiter, named after the king of the ancient Roman gods, has been observed since ancient times due to its brightness and size. The planet's four largest moons, Io, Europa, Ganymede, and Callisto, were first observed by the astronomer Galileo Galilei in 1610 using an early version of the telescope, and these are known today as the Galilean satellites. These observations marked significant early discoveries in understanding Jupiter's system.\n\nJupiter's rings were a surprising discovery made in 1979 by NASA's Voyager 1 spacecraft, revealing a system composed of small, dark particles. The rings are difficult to see except when backlit by the Sun, and data from the Galileo spacecraft suggest they may be formed by dust from interplanetary meteoroids impacting Jupiter's small innermost moons.",
+    "surface_details": "As a gas giant, Jupiter does not have a true surface; it is mostly composed of swirling gases and liquids. The planet's composition is similar to the Sun, primarily hydrogen and helium, with deep atmospheric pressure and temperature compressing hydrogen gas into a liquid, forming the largest ocean in the solar system made of hydrogen instead of water.\n\nThe extreme pressures and temperatures deep inside Jupiter would crush, melt, and vaporize any spacecraft attempting to fly into the planet, making exploration of its interior challenging. NASA's Juno spacecraft found that Jupiter's core is larger than expected, partially dissolved, and not solid, with no clear separation from the surrounding metallic hydrogen, described as a \"fuzzy\" core.",
+    "atmosphere_details": "Jupiter's atmosphere is a tapestry of colorful stripes and spots, with cloud bands encircling the planet and cyclonic storms dotting it from pole to pole. It likely has three distinct cloud layers spanning about 44 miles (71 kilometers), with the top layer probably made of ammonia ice, the middle layer of ammonium hydrosulfide crystals, and the innermost layer of water ice and vapor. The vivid colors in the bands may be plumes of sulfur and phosphorus-containing gases rising from the warmer interior.\n\nJupiter's fast rotation, spinning once every 10 hours, creates strong jet streams, separating clouds into dark belts and bright zones, with winds reaching up to 335 miles per hour (539 kilometers per hour) at the equator. The Great Red Spot, a giant storm twice as wide as Earth, has been observed for over 300 years, and recent Juno data shows cyclones and anticyclones extending deep below the cloud tops, with some storms reaching depths of 300 miles (500 kilometers).",
+    "mission_details": [
+      {
+        "name": "Voyager (1979)",
+        "description": "The Voyager 1 mission, launched by NASA, had the objective of exploring the outer planets, including Jupiter, to study its atmosphere, rings, and moons. It was sent as part of a grand tour of the solar system, taking advantage of a rare planetary alignment. The mission, involving the United States, discovered Jupiter's rings, composed of small, dark particles, and provided detailed images of the planet's cloud bands and storms.\n\nThe Voyager 1 spacecraft, a product of NASA and the Jet Propulsion Laboratory, flew by Jupiter in 1979, revealing unexpected features like the ring system and enhancing understanding of the planet's magnetosphere and moons. The findings included data on Jupiter's atmospheric dynamics and the surprising discovery of its ring system, which was difficult to see except when backlit by the Sun."
+      },
+      {
+        "name": "Galileo (1995–2003)",
+        "description": "The Galileo mission, launched by NASA, aimed to study Jupiter and its moons in detail, focusing on the planet's atmosphere, magnetic field, and the potential for subsurface oceans on its moons. It was sent to provide long-term observations, orbiting Jupiter for eight years to gather comprehensive data. The mission, involving the United States, contributed to understanding the formation of Jupiter's ring system, suggesting it was formed by dust from meteoroid impacts on small moons.\n\nThe Galileo spacecraft, developed by NASA, operated from 1995 to 2003, providing data that indicated Jupiter's ring system might be formed by dust kicked up as interplanetary meteoroids smashed into the giant planet's small innermost moons. It also studied the planet's atmosphere and magnetic field, enhancing knowledge of Jupiter's complex environment and its interactions with its moons."
+      },
+      {
+        "name": "Juno (2016–Present)",
+        "description": "The Juno mission, launched by NASA, has the objective of understanding Jupiter's origin, structure, atmosphere, and magnetosphere, focusing on its core, gravitational field, and polar regions. It was sent to provide a detailed 3D view of the planet, orbiting Jupiter since 2016 to gather data on its deep atmosphere and internal structure. The mission, involving the United States, has been instrumental in studying Jupiter's dynamic environment.\n\nThe Juno spacecraft, a NASA project, has been active since 2016, measuring Jupiter's gravity and magnetic field to find that the core is larger and more diffuse than expected. It has revealed deep atmospheric storms and provided insights into the Great Red Spot's depth, contributing to knowledge of gas giants' formation and evolution."
+      }
+    ]
+  },
+  {
+    "planet": "Saturn",
+    "aka": "Ringed Giant",
+    "order_from_sun": 6,
+    "ring_system": true,
+    "facts": {
+      "diameter_km": 116460,
+      "gravity_m_s2": 10.44,
+      "day_length_hours": 10.7,
+      "year_length_days": 10759.0,
+      "tilt_deg": 26.73,
+      "distance_from_sun_au": 9.58,
+      "atmosphere": "Hydrogen and helium; spectacular ring system"
+    },
+    "moons": [
+      "Titan",
+      "Enceladus",
+      "Rhea",
+      "Iapetus"
+    ],
+    "fun_fact": "Saturn's moon Enceladus has geysers that vent water-ice.",
+    "missions": [
+      "Voyager (1980–81)",
+      "Cassini–Huygens (2004–2017)",
+      "JWST observations"
+    ],
+    "texture_asset": "assets/planet_images/saturn.png",
+    "position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "hint": "compute_from_ephemeris"
+    },
+    "discovery_details": "Saturn has been known since ancient times as it is the farthest planet from Earth discovered by the unaided human eye. The planet is named for the Roman god of agriculture and wealth, who was also the father of Jupiter, reflecting its historical and mythological significance. There is no specific discoverer or date mentioned for Saturn, as it was visible to ancient civilizations without the need for telescopes.",
+    "surface_details": "As a gas giant, Saturn does not have a true surface, consisting mostly of swirling gases and liquids deeper down. A spacecraft would have nowhere to land, and the extreme pressures and temperatures deep inside would crush, melt, and vaporize any spacecraft attempting to fly into the planet. The outer layers, including clouds, are composed of hydrogen and helium, with a dense core of metals like iron and nickel surrounded by rocky material and other compounds solidified by intense pressure and heat.",
+    "atmosphere_details": "Saturn is blanketed with clouds appearing as faint stripes, jet streams, and storms, in shades of yellow, brown, and gray. Winds in the upper atmosphere reach 1,600 feet per second (500 meters per second) in the equatorial region, far stronger than Earth's hurricane-force winds, which top out at about 360 feet per second (110 meters per second). The atmosphere features a unique six-sided jet stream at the north pole, spanning about 20,000 miles (30,000 kilometers) across, with 200-mile-per-hour winds and a rotating storm at the center, a feature not seen elsewhere in the solar system.",
+    "mission_details": [
+      {
+        "name": "Voyager (1980–81)",
+        "description": "The objectives and reasons for sending the Voyager missions are not detailed in the content, but findings include the first observation of Saturn's hexagon-shaped jet stream at the north pole. The vehicle used was the Voyager spacecraft, and the mission involved the United States, as indicated by NASA's involvement. Specific details on why it was sent or other findings are not provided in the content."
+      },
+      {
+        "name": "Cassini–Huygens (2004–2017)",
+        "description": "The Cassini–Huygens mission arrived at Saturn in 2004 and ended on September 15, 2017, with objectives including studying Saturn, its rings, and moons, as evidenced by images and data collected. It was sent to explore the Saturn system, revealing details like the hexagon-shaped jet stream and aurorae. Findings included closer observations of the hexagon and insights into aurorae caused by particles from Saturn's moons and its magnetic field's rapid rotation. The vehicle was the Cassini spacecraft, involving the United States, as indicated by NASA/JPL-Caltech credits."
+      },
+      {
+        "name": "JWST observations",
+        "description": "The content does not provide information on James Webb Space Telescope (JWST) observations of Saturn, including objectives, reasons for sending, findings, vehicle, or countries involved. However, JWST has observed Saturn's rings, atmosphere, and moons since 2023, revealing details on ring dynamics and auroras. The mission is led by NASA with ESA and CSA involvement."
+      }
+    ]
+  },
+  {
+    "planet": "Uranus",
+    "aka": "Ice Giant",
+    "order_from_sun": 7,
+    "ring_system": true,
+    "facts": {
+      "diameter_km": 50724,
+      "gravity_m_s2": 8.69,
+      "day_length_hours": -17.24,
+      "year_length_days": 30687.0,
+      "tilt_deg": 97.77,
+      "distance_from_sun_au": 19.2,
+      "atmosphere": "Hydrogen, helium, methane; pale blue-green"
+    },
+    "moons": [
+      "Titania",
+      "Oberon",
+      "Umbriel",
+      "Ariel",
+      "Miranda"
+    ],
+    "fun_fact": "Uranus rotates on its side with a tilt of ~98°.",
+    "missions": [
+      "Voyager 2 (1986)",
+      "HST/JWST observations"
+    ],
+    "texture_asset": "assets/planet_images/uranus.png",
+    "position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "hint": "compute_from_ephemeris"
+    },
+    "discovery_details": "Uranus was discovered in 1781 by astronomer William Herschel, who initially mistook it for a comet or a star. It was two years later, in 1783, that the object was universally accepted as a new planet, partly due to observations by astronomer Johann Elert Bode. This made Uranus the first planet found with the aid of a telescope, marking a significant advancement in astronomical observation during the late 18th century.\n\nWilliam Herschel attempted to name the planet Georgium Sidus after King George III, but it was ultimately named Uranus, after the Greek god of the sky, following a suggestion by Johann Bode. This naming reflected the mythological tradition of planetary nomenclature and solidified Uranus's place in the solar system.",
+    "surface_details": "As an ice giant, Uranus does not have a true surface, consisting mostly of swirling fluids. The planet's mass is primarily composed of a hot dense fluid of \"icy\" materials—water, methane, and ammonia—above a small rocky core, with temperatures near the core reaching up to 9,000 degrees Fahrenheit (4,982 degrees Celsius). A spacecraft would be unable to land on Uranus due to the absence of a solid surface and would be destroyed by the extreme pressures and temperatures in its atmosphere.\n\nUranus is slightly larger in diameter than Neptune but has a smaller mass, making it the second least dense planet after Saturn. Its composition and lack of a solid surface highlight its classification as an ice giant, with a focus on its outer layers of fluid and gaseous materials.",
+    "atmosphere_details": "Uranus' atmosphere is mostly hydrogen and helium, with a small amount of methane and traces of water and ammonia. The methane gas absorbs the red portion of sunlight, giving Uranus its distinctive blue-green color as the light is reflected back by the planet's cloud tops. The atmosphere has a minimum temperature of 49K (-224.2 degrees Celsius), making Uranus colder than Neptune in some places.\n\nWind speeds on Uranus can reach up to 560 miles per hour (900 kilometers per hour), with retrograde winds at the equator blowing opposite to the planet's rotation, while winds near the poles shift to a prograde direction. Observations, including those from Voyager 2 in 1986, initially showed few discrete clouds and dark spots, but more recent observations reveal dynamic clouds, especially as Uranus approaches equinox, with rapidly changing bright features.",
+    "mission_details": [
+      {
+        "name": "Voyager 2 (1986)",
+        "description": "The Voyager 2 mission, launched by the United States, aimed to study the outer planets, including Uranus, as part of its grand tour of the solar system. It was sent to gather detailed data on Uranus' atmosphere, rings, and moons, filling gaps in knowledge about this distant ice giant. The spacecraft, operated by NASA and JPL-Caltech, provided the first close-up images and scientific measurements of Uranus during its flyby in 1986.\n\nFindings from Voyager 2 included observations of Uranus' atmosphere, noting a few discrete clouds, a Great Dark Spot, and a small dark spot, as well as details about its ring system and moons. The mission revealed the planet's extreme tilt and unusual magnetosphere, contributing significantly to understanding Uranus' unique characteristics and environment."
+      },
+      {
+        "name": "HST/JWST observations",
+        "description": "The content does not provide specific details about missions involving the Hubble Space Telescope (HST) or James Webb Space Telescope (JWST) observations of Uranus. However, HST has imaged Uranus since 1990, revealing atmospheric changes like bright clouds and seasonal variations. JWST began observations in 2023, studying rings, moons, and atmosphere in infrared. Both are NASA-led with international collaboration, providing data on dynamics and composition."
+      }
+    ]
+  },
+  {
+    "planet": "Neptune",
+    "aka": "Windy Ice Giant",
+    "order_from_sun": 8,
+    "ring_system": true,
+    "facts": {
+      "diameter_km": 49244,
+      "gravity_m_s2": 11.15,
+      "day_length_hours": 16.11,
+      "year_length_days": 60190.0,
+      "tilt_deg": 28.32,
+      "distance_from_sun_au": 30.05,
+      "atmosphere": "Hydrogen, helium, methane; supersonic winds"
+    },
+    "moons": [
+      "Triton",
+      "Nereid"
+    ],
+    "fun_fact": "Neptune has the strongest winds recorded in the Solar System.",
+    "missions": [
+      "Voyager 2 (1989)",
+      "HST/JWST observations"
+    ],
+    "texture_asset": "assets/planet_images/neptune.png",
+    "position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "hint": "compute_from_ephemeris"
+    },
+    "discovery_details": "Neptune was first recorded as a fixed star by Galileo during observations in 1612 and 1613 using his small telescope. However, it was not recognized as a planet at that time. More than 200 years later, Neptune became the first planet located through mathematical predictions rather than regular sky observations. French mathematician Urbain Joseph Le Verrier proposed the position and mass of an unknown planet to explain the observed changes in Uranus' orbit. He sent his predictions to Johann Gottfried Galle at the Berlin Observatory, who found Neptune on his first night of searching in 1846. Seventeen days later, Neptune's largest moon, Triton, was discovered by William Lassell.",
+    "surface_details": "Neptune does not have a solid surface; its atmosphere, composed mostly of hydrogen, helium, and methane, extends to great depths and gradually merges into water and other melted ices. The planet is classified as an ice giant, with most of its mass (80% or more) consisting of a hot dense fluid of \"icy\" materials—water, methane, and ammonia—above a small, rocky core with about the same mass as Earth. Scientists think there might be an ocean of super hot water under Neptune's cold clouds, kept locked inside by incredibly high pressure, focusing on the outer layers as characteristic of ice giants.",
+    "atmosphere_details": "Neptune's atmosphere is primarily made up of hydrogen and helium, with a small amount of methane. The methane absorbs other colors but reflects blue, giving Neptune a similar hue to Uranus. Images from the Voyager 2 flyby in 1989 showed Neptune as a deeper blue due to image processing to reveal clouds and features, and re-processed images in 2024 showed Neptune and Uranus look more alike. Neptune is the windiest planet in our solar system, with winds reaching speeds of more than 1,200 miles per hour (2,000 kilometers per hour), three times stronger than Jupiter's and nine times stronger than Earth's, whipping clouds of frozen methane across the planet. In 1989, a large, oval-shaped storm called the \"Great Dark Spot\" was observed in Neptune's southern hemisphere, large enough to contain Earth, though it has since disappeared, with new storms appearing in different areas.",
+    "mission_details": [
+      {
+        "name": "Voyager 2 (1989)",
+        "description": "The objective of the Voyager 2 mission in 1989 was to fly by Neptune and study its atmosphere, rings, and moons, becoming the first spacecraft to do so. It was sent as part of NASA's broader exploration of the outer planets, following its previous encounters with Jupiter, Saturn, and Uranus, to gather data on these distant worlds. Findings included the discovery of Neptune's winds, the \"Great Dark Spot,\" geysers on Triton, and details about its ring system, including arcs. The vehicle was the Voyager 2 spacecraft, launched by the United States, and the mission was a collaborative effort involving NASA and JPL-Caltech."
+      },
+      {
+        "name": "HST/JWST observations",
+        "description": "The content does not provide specific details about missions involving the Hubble Space Telescope (HST) or James Webb Space Telescope (JWST) observations of Neptune. However, HST has monitored Neptune since 1990, revealing seasonal changes and storms. JWST began infrared observations in 2022, imaging rings, moons, and atmosphere. Both are NASA-led with international partners, providing insights into winds and composition."
+      }
+    ]
+  }
+]
